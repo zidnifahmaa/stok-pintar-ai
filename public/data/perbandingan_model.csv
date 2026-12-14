@@ -1,0 +1,5 @@
+,RMSE,MAE,MAPE,WAPE,detik
+Spark GBTRegressor,7.87,6.08,13.39,11.12,936.0
+Spark RandomForest,8.24,6.34,14.06,11.6,631.0
+TensorFlow LSTM,9.4,7.05,15.73,12.9,47.0
+Seasonal Naive (pekan lalu),12.06,9.08,19.93,16.61,
